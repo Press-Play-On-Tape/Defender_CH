@@ -1,0 +1,16 @@
+{
+  "id": "defender",
+  "title": "DEFENDER",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Five gems lie in the city, and the planes are coming down for them. Shoot the thieves before their beams have done, dodge the mines, and leave the lightning alone.",
+  "genre": "Action",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    { "control": "LEFT / RIGHT", "action": "Fly that way, faster the longer it is held" },
+    { "control": "UP / DOWN", "action": "Climb and dive" },
+    { "control": "A", "action": "Fire; start / confirm" },
+    { "control": "B", "action": "Pause, to carry on or quit" },
+    { "control": "START", "action": "Pause (hold 3 s: back to the game menu)" }
+  ]
+}

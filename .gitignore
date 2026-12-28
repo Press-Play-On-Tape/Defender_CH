@@ -1,0 +1,7 @@
+build/
+scripts/host_test/work/
+scripts/host_test/shots/
+__pycache__/
+.DS_Store
+scripts/host_test/defender_host*
+scripts/host_test/obj/
